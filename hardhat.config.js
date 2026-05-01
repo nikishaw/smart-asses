@@ -13,6 +13,11 @@ module.exports = {
       url: process.env.SEPOLIA_RPC_URL || "",
       accounts: /^0x[0-9a-fA-F]{64}$/.test(process.env.PRIVATE_KEY || "") ? [process.env.PRIVATE_KEY] : [],
     },
+    megaeth: {
+      url: "https://carrot.megaeth.com/rpc",
+      chainId: 6343,
+      accounts: /^0x[0-9a-fA-F]{64}$/.test(process.env.PRIVATE_KEY || "") ? [process.env.PRIVATE_KEY] : [],
+    },
   },
   etherscan: { apiKey: process.env.ETHERSCAN_API_KEY || "" },
 };
